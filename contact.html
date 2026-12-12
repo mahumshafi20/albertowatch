@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -12,5 +12,373 @@
         <li><a href="about.html">About us</a></li>
         <li><a href="contact.html">Contact us</a></li>
     </ul>
+</body>
+</html> -->
+
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Contact Us | ALBERTO</title>
+
+    <!-- Same Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Your Existing CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-hero {
+            background: var(--blue);
+            color: white;
+            padding: 90px 20px;
+            text-align: center;
+        }
+
+        .contact-hero h1 {
+            font: 600 clamp(3rem, 7vw, 6rem)/1 var(--display);
+            letter-spacing: -.07em;
+        }
+
+        .contact-hero h1 span {
+            color: var(--lime);
+        }
+
+        .contact-hero p {
+            color: #c5cbff;
+            font-size: 13px;
+            margin-top: 18px;
+        }
+
+        .contact-section {
+            background: var(--paper);
+            padding: 90px 0;
+        }
+
+        .contact-heading {
+            font: 600 clamp(2.5rem, 5vw, 4rem)/1 var(--display);
+            letter-spacing: -.07em;
+            color: var(--blue);
+        }
+
+        .contact-form-box {
+            background: white;
+            padding: 40px;
+        }
+
+        .contact-form-box h3,
+        .contact-info h3 {
+            font: 600 26px var(--display);
+            margin-bottom: 30px;
+        }
+
+        .contact-form-box label {
+            display: block;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .08em;
+            margin-bottom: 8px;
+        }
+
+        .contact-form-box .form-control {
+            border-radius: 0;
+            padding: 13px;
+            margin-bottom: 20px;
+            font-family: var(--body);
+            font-size: 12px;
+            border: 1px solid #d9dad4;
+        }
+
+        .contact-form-box .form-control:focus {
+            border-color: var(--blue);
+            box-shadow: none;
+        }
+
+        .contact-info {
+            background: var(--blue);
+            color: white;
+            padding: 40px;
+            height: 100%;
+        }
+
+        .contact-info h3 {
+            color: white;
+        }
+
+        .info-item {
+            display: flex;
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+
+        .info-item i {
+            color: var(--lime);
+            font-size: 22px;
+        }
+
+        .info-item h6 {
+            color: var(--lime);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .1em;
+        }
+
+        .info-item p {
+            color: #c5cbff;
+            font-size: 12px;
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        @media(max-width:575px) {
+            .contact-section {
+                padding: 60px 0;
+            }
+
+            .contact-form-box,
+            .contact-info {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Top Line -->
+<div class="topline">
+    <span>FREE SHIPPING ON ORDERS OVER $150</span>
+    <span class="topline-right">
+        DESIGNED FOR EVERY DAY
+        <i class="bi bi-arrow-up-right"></i>
+    </span>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark main-nav">
+    <div class="container-fluid px-lg-5">
+
+        <a class="navbar-brand logo" href="index.html">
+            ALBERTO<span class="logo-dot">.</span>
+            <small>WATCH COMPANY</small>
+        </a>
+
+        <button class="navbar-toggler shadow-none"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#shop">Shop watches</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html#difference">Our difference</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Alberto</a>
+                </li>
+            </ul>
+
+            <div class="nav-tools">
+                <a href="index.html#shop"><i class="bi bi-search"></i></a>
+                <a href="index.html#shop" class="bag-link">
+                    <i class="bi bi-bag"></i>
+                    <span>0</span>
+                </a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+        </div>
+    </div>
+</nav>
+
+<!-- Contact Hero -->
+<section class="contact-hero">
+    <div class="eyebrow light-eyebrow">WE ARE HERE FOR YOU</div>
+
+    <h1>Let's talk <span>time.</span></h1>
+
+    <p>
+        Questions, feedback or just want to say hello?
+        We'd love to hear from you.
+    </p>
+</section>
+
+<!-- Contact Section -->
+<section class="contact-section">
+
+    <div class="container-fluid px-lg-5">
+
+        <div class="text-center mb-5">
+            <div class="eyebrow">GET IN TOUCH / ALBERTO</div>
+            <h2 class="contact-heading">We'd love to hear from you.</h2>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Contact Form -->
+            <div class="col-lg-7">
+
+                <div class="contact-form-box">
+
+                    <h3>Send us a message.</h3>
+
+                    <form action="#" method="post">
+
+                        <label>YOUR NAME</label>
+                        <input type="text"
+                            class="form-control"
+                            placeholder="Enter your name"
+                            required>
+
+                        <label>EMAIL ADDRESS</label>
+                        <input type="email"
+                            class="form-control"
+                            placeholder="Enter your email"
+                            required>
+
+                        <label>SUBJECT</label>
+                        <input type="text"
+                            class="form-control"
+                            placeholder="How can we help?">
+
+                        <label>YOUR MESSAGE</label>
+                        <textarea class="form-control"
+                            rows="5"
+                            placeholder="Write your message..."
+                            required></textarea>
+
+                        <button type="submit" class="btn btn-lime">
+                            Send Message
+                            <i class="bi bi-arrow-up-right"></i>
+                        </button>
+
+                    </form>
+
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-5">
+
+                <div class="contact-info">
+
+                    <h3>Contact information.</h3>
+
+                    <div class="info-item">
+                        <i class="bi bi-geo-alt"></i>
+                        <div>
+                            <h6>OUR LOCATION</h6>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-envelope"></i>
+                        <div>
+                            <h6>EMAIL ADDRESS</h6>
+                            <p>info@albertowatch.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-telephone"></i>
+                        <div>
+                            <h6>PHONE NUMBER</h6>
+                            <p>+92 300 1234567</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-clock"></i>
+                        <div>
+                            <h6>WORKING HOURS</h6>
+                            <p>Monday - Saturday</p>
+                            <p>9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <i class="bi bi-instagram"></i>
+                        <div>
+                            <h6>FOLLOW US</h6>
+                            <p>Follow Alberto for new collections.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+
+    <div class="container-fluid px-lg-5">
+
+        <div class="row gy-4 align-items-start">
+
+            <div class="col-lg-5">
+                <a class="footer-logo" href="index.html">
+                    ALBERTO<span>.</span>
+                </a>
+                <p>Time, reimagined. Made for the way you live.</p>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h4>EXPLORE</h4>
+                <a href="index.html#shop">Shop watches</a>
+                <a href="index.html#difference">Our difference</a>
+                <a href="about.html">Our story</a>
+            </div>
+
+            <div class="col-6 col-lg-2">
+                <h4>SUPPORT</h4>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html">Shipping</a>
+                <a href="contact.html">Care guide</a>
+            </div>
+
+            <div class="col-lg-3 footer-social">
+                <h4>FOLLOW THE MOMENT</h4>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-pinterest"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 ALBERTO WATCH COMPANY</span>
+            <span>DESIGNED WITH TIME IN MIND.</span>
+        </div>
+
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
 </html>
